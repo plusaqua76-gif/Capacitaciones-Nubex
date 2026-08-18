@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capacitaciones Nubex - Aprende creando. Construye el futuro.</title>
+  <meta name="description" content="Plataforma de capacitaciones tecnológicas de desarrollo de software para niños, jóvenes y adultos.">
+  
+  <!-- Google Fonts: Space Grotesk & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos del Proyecto -->
+  <link rel="stylesheet" href="/css/style.css">
+  
+  <!-- Favicon Oficial Nubex -->
+  <link rel="icon" type="image/png" href="https://res.cloudinary.com/uzu50olu/image/upload/f_auto,q_auto/Logo_Nubex">
+</head>
+<body class="dark-theme">
+
+  <!-- =========================================
+       1. NAVBAR (FIJA Y RESPONSIVA)
+       ========================================= -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#inicio" class="logo-container" aria-label="Capacitaciones Nubex Inicio">
+        <div class="logo-glow-wrapper">
+          <div class="logo-aura"></div>
+          <img src="https://res.cloudinary.com/uzu50olu/image/upload/f_auto,q_auto/Logo_Nubex" alt="Nubex Logo" class="brand-logo-img" width="34" height="34" loading="eager" referrerPolicy="no-referrer">
+        </div>
+        <span class="logo-text">Capacitaciones <span>Nubex</span></span>
+      </a>
+
+      <!-- Menú de Navegación -->
+      <ul class="nav-menu">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+        <li><a href="#programas" class="nav-link">Programas</a></li>
+        <li><a href="#metodologia" class="nav-link">Metodología</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        <!-- Acciones en Menú Móvil -->
+        <li class="nav-actions-mobile">
+          <a href="#solicitar-admision" class="btn btn-primary btn-sm">Inscribirme</a>
+        </li>
+      </ul>
+
+      <!-- Botón de Acción Principal en Escritorio -->
+      <div class="nav-actions">
+        <a href="#solicitar-admision" class="btn btn-primary btn-sm">Inscribirme</a>
+      </div>
+
+      <!-- Botón Hamburguesa para Móviles -->
+      <button class="menu-toggle" type="button" id="menuToggleBtn" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Overlay para Menú Móvil -->
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <!-- =========================================
+       2. HERO PRINCIPAL (ESTILO HIGH-END STUDIO & LIMPIO)
+       ========================================= -->
+  <header class="hero" id="inicio">
+    <!-- Canvas interactivo de partículas tecnológicas de fondo -->
+    <canvas id="heroParticlesCanvas" class="hero-particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- Luces ambientales de fondo con desenfoque suave -->
+    <div class="hero-ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="hero-ambient-glow glow-2" aria-hidden="true"></div>
+    <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-grid-layout">
+      <!-- Columna Izquierda: Información & Llamados a la Acción -->
+      <div class="hero-content reveal">
+        <a href="#solicitar-admision" class="hero-tag">
+          <span class="hero-tag-pulse"></span>
+          <span class="hero-tag-text">Convocatoria 2026 • Clases en Vivo & Mentoría 1 a 1</span>
+          <svg class="hero-tag-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+
+        <h1 class="hero-title">
+          Aprende a programar creando <span class="hero-gradient-text">tecnología real</span> desde los 7 años
+        </h1>
+        
+        <p class="hero-subtitle">
+          Formamos a los creadores digitales del mañana a través de proyectos interactivos, videojuegos, inteligencia artificial y aplicaciones web guiadas por mentores expertos.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#programas" class="btn btn-primary btn-hero-main">
+            <span>Explorar Programas</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#solicitar-admision" class="btn btn-secondary btn-hero-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span>Agendar Clase de Prueba</span>
+          </a>
+        </div>
+
+        <!-- Indicador de Confianza y Calificación Social (Studio Proof) -->
+        <div class="hero-social-proof">
+          <div class="proof-avatars">
+            <span class="proof-avatar" style="background: linear-gradient(135deg, #38bdf8, #0284c7);">SC</span>
+            <span class="proof-avatar" style="background: linear-gradient(135deg, #818cf8, #4f46e5);">VM</span>
+            <span class="proof-avatar" style="background: linear-gradient(135deg, #34d399, #059669);">AL</span>
+            <span class="proof-avatar" style="background: linear-gradient(135deg, #f472b6, #db2777);">JC</span>
+          </div>
+          <div class="proof-info">
+            <div class="proof-stars">
+              <span class="star-gold">★★★★★</span> <span class="proof-rating">4.9 / 5.0</span>
+            </div>
+            <span class="proof-text">Avalado por familias • +100 proyectos construidos</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Columna Derecha: IDE Interactivo / Showcase Tecnológico -->
+      <div class="hero-visual reveal reveal-right">
+        <div class="hero-ide-container">
+          
+          <!-- Badge Flotante Superior: Videojuegos & Lógica -->
+          <div class="floating-badge badge-top-right">
+            <div class="floating-badge-icon badge-game">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h4m-2-2v4m10-2h.01m-4 0h.01"/></svg>
+            </div>
+            <div>
+              <div class="floating-badge-title">100% Práctico</div>
+              <div class="floating-badge-subtitle">Videojuegos & Código Real</div>
+            </div>
+          </div>
+
+          <!-- Ventana IDE -->
+          <div class="hero-ide-window">
+            <!-- Header de la ventana estilo editor moderno -->
+            <div class="ide-header">
+              <div class="ide-window-dots">
+                <span class="dot-red"></span>
+                <span class="dot-yellow"></span>
+                <span class="dot-green"></span>
+              </div>
+              <div class="ide-tabs" id="heroIdeTabs">
+                <button class="ide-tab active" data-lang="python" type="button">
+                  <span class="ide-tab-icon">🐍</span> juego_espacial.py
+                </button>
+                <button class="ide-tab" data-lang="javascript" type="button">
+                  <span class="ide-tab-icon">⚡</span> app_web.js
+                </button>
+                <button class="ide-tab" data-lang="scratch" type="button">
+                  <span class="ide-tab-icon">🧩</span> logica_scratch.blocks
+                </button>
+              </div>
+              <div class="ide-status-pill">
+                <span class="pulse-live"></span> En Vivo
+              </div>
+            </div>
+
+            <!-- Código con resaltado de sintaxis -->
+            <div class="ide-code-body" id="heroCodeBody">
+              <div class="code-lines">
+                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+              </div>
+              <div class="code-content" id="heroCodeContent">
+                <p><span class="code-comment"># 🚀 Capacitaciones Nubex: Creando mi primer videojuego</span></p>
+                <p><span class="code-keyword">import</span> <span class="code-var">nubex_academy</span> <span class="code-keyword">as</span> <span class="code-var">nubex</span></p>
+                <p>&nbsp;</p>
+                <p><span class="code-var">estudiante</span> = <span class="code-func">nubex.crear_programador</span>(nombre=<span class="code-str">"Santiago"</span>, edad=<span class="code-num">10</span>)</p>
+                <p><span class="code-var">juego</span> = <span class="code-var">estudiante</span>.<span class="code-func">crear_juego</span>(titulo=<span class="code-str">"Misión Marte 2026"</span>, tipo=<span class="code-str">"Aventura 2D"</span>)</p>
+                <p>&nbsp;</p>
+                <p><span class="code-var">juego</span>.<span class="code-func">programar_fisicas</span>(gravedad=<span class="code-num">9.8</span>, velocidad=<span class="code-str">"Alta"</span>)</p>
+                <p><span class="code-var">juego</span>.<span class="code-func">integrar_ia</span>(asistente=<span class="code-str">"Bot Inteligente"</span>)</p>
+                <p><span class="code-func">print</span>(<span class="code-str">"🎮 ¡Juego compilado y listo para jugar en la nube!"</span>)</p>
+              </div>
+            </div>
+
+            <!-- Terminal / Consola de Ejecución en vivo -->
+            <div class="ide-terminal">
+              <div class="terminal-header">
+                <div class="terminal-title">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                  Consola Interactiva Nubex
+                </div>
+                <button class="btn-run-code" id="btnRunHeroCode" type="button">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  Ejecutar Código
+                </button>
+              </div>
+              <div class="terminal-logs" id="heroTerminalLogs">
+                <div class="log-line log-success">
+                  <span class="log-arrow">➜</span> [Nubex Studio] Iniciando compilación de módulos...
+                </div>
+                <div class="log-line log-info">
+                  <span class="log-arrow">➜</span> 🎮 Servidor local iniciado: 60 FPS estables • Física activada
+                </div>
+                <div class="log-line log-highlight">
+                  <span class="log-star">★</span> ¡Felicitaciones! Habilidad desbloqueada: <strong>Pensamiento Lógico & Algoritmos</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Badge Flotante Inferior Izquierdo: Certificado & Portafolio -->
+          <div class="floating-badge badge-bottom-left">
+            <div class="floating-badge-icon badge-cert">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/></svg>
+            </div>
+            <div>
+              <div class="floating-badge-title">Portafolio Digital</div>
+              <div class="floating-badge-subtitle">Proyectos en la Nube</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================
+       3. SECCIÓN DE CONTADORES / MÉTRICAS
+       ========================================= -->
+  <section class="metrics">
+    <div class="container">
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <!-- Modificar fácilmente el valor objetivo en data-target -->
+          <div class="metric-number"><span class="plus">+</span><span class="metric-number-val" data-target="4">0</span></div>
+          <div class="metric-label">Programas Especializados</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number"><span class="plus">+</span><span class="metric-number-val" data-target="100">0</span></div>
+          <div class="metric-label">Proyectos Creados</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number"><span class="plus">+</span><span class="metric-number-val" data-target="300">0</span></div>
+          <div class="metric-label">Horas de Formación</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-number"><span class="plus">+</span><span class="metric-number-val" data-target="20">0</span></div>
+          <div class="metric-label">Tecnologías Clave</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       4. ¿POR QUÉ NUBEX?
+       ========================================= -->
+  <section class="section-padding bg-dark-section dark-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Diferenciales</span>
+        <h2 class="section-title">¿Por qué estudiar en Capacitaciones Nubex?</h2>
+        <p class="section-subtitle">Diseñamos una experiencia formativa basada en la excelencia, adaptabilidad y herramientas del mundo real.</p>
+      </div>
+
+      <div class="why-grid">
+        <!-- Tarjeta 1 -->
+        <div class="why-card reveal stagger-reveal">
+          <div class="why-icon-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <h3 class="why-card-title">Aprendizaje basado en proyectos</h3>
+          <p class="why-card-text">Nuestros estudiantes no solo consumen teoría; crean videojuegos, aplicaciones y sistemas desde la primera sesión.</p>
+        </div>
+        <!-- Tarjeta 2 -->
+        <div class="why-card reveal stagger-reveal">
+          <div class="why-icon-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"/><path d="M6 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"/><path d="M15 6H9"/></svg>
+          </div>
+          <h3 class="why-card-title">Tecnologías reales</h3>
+          <p class="why-card-text">Utilizamos las herramientas estándar del mercado profesional para garantizar habilidades altamente valoradas.</p>
+        </div>
+        <!-- Tarjeta 3 -->
+        <div class="why-card reveal stagger-reveal">
+          <div class="why-icon-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3 class="why-card-title">Metodología práctica</h3>
+          <p class="why-card-text">Clases dinámicas enfocadas en la resolución de problemas lógicos reales a través de dinámicas activas.</p>
+        </div>
+        <!-- Tarjeta 4 -->
+        <div class="why-card reveal stagger-reveal">
+          <div class="why-icon-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="why-card-title">Profesores especializados</h3>
+          <p class="why-card-text">Mentores con experiencia real en la industria del software apasionados por enseñar y guiar el talento.</p>
+        </div>
+        <!-- Tarjeta 5 -->
+        <div class="why-card reveal stagger-reveal">
+          <div class="why-icon-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 class="why-card-title">Preparación para el futuro</h3>
+          <p class="why-card-text">El desarrollo de software es el lenguaje del mañana. Formamos creadores y arquitectos, no solo usuarios.</p>
+        </div>
+        <!-- Tarjeta 6 -->
+        <div class="why-card reveal stagger-reveal">
+          <div class="why-icon-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3 class="why-card-title">Desarrollo de pensamiento lógico</h3>
+          <p class="why-card-text">Estimulamos la abstracción, la lógica estructurada, la resolución analítica y la matemática aplicada.</p>
+        </div>
+        <!-- Tarjeta 7 -->
+        <div class="why-card reveal stagger-reveal">
+          <div class="why-icon-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="why-card-title">Trabajo colaborativo</h3>
+          <p class="why-card-text">Los estudiantes trabajan en equipos multidisciplinarios para simular dinámicas reales de startups tecnológicas.</p>
+        </div>
+        <!-- Tarjeta 8 -->
+        <div class="why-card reveal stagger-reveal">
+          <div class="why-icon-container">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3 class="why-card-title">Creatividad</h3>
+          <p class="why-card-text">Fomentamos que cada estudiante diseñe personajes, mecánicas y soluciones únicas a problemas cotidianos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       5. VIDEO DE PRESENTACIÓN (CON ENLACE COMENTADO)
+       ========================================= -->
+  <section class="section-padding video-section bg-dark-section dark-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Nuestra Academia</span>
+        <h2 class="section-title">Conoce Capacitaciones Nubex</h2>
+        <p class="section-subtitle">Descubre en este video cómo funciona nuestra metodología innovadora y la experiencia de nuestros estudiantes.</p>
+      </div>
+
+      <div class="video-container instagram-video reveal">
+        <!-- =======================================================
+             === REEMPLAZAR ENLACE DEL VIDEO DE INSTAGRAM AQUÍ ===
+             ======================================================= -->
+        <iframe 
+          src="https://www.instagram.com/reel/DH5sgd2uID7/embed" 
+          title="Video de presentación Capacitaciones Nubex" 
+          allowtransparency="true"
+          allowfullscreen="true"
+          frameborder="0"
+          scrolling="no">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       6. ROADMAP (LÍNEA DEL TIEMPO ESTUDIANTIL)
+       ========================================= -->
+  <section class="section-padding bg-dark-section dark-section" id="roadmap">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ruta de Formación</span>
+        <h2 class="section-title">Roadmap del Estudiante</h2>
+        <p class="section-subtitle">Acompañamos el crecimiento cognitivo y técnico del estudiante en cada etapa de su desarrollo.</p>
+      </div>
+
+      <div class="roadmap-container">
+        <!-- Etapa 1 -->
+        <div class="roadmap-item reveal">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-content">
+            <span class="roadmap-age">7-9 AÑOS</span>
+            <h3 class="roadmap-stage-title">Exploradores Digitales</h3>
+            <p class="roadmap-text">Introducción lúdica a la programación, animación y modelado 3D básico mediante bloques y juegos dinámicos.</p>
+          </div>
+        </div>
+        <!-- Etapa 2 -->
+        <div class="roadmap-item reveal">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-content">
+            <span class="roadmap-age">10-12 AÑOS</span>
+            <h3 class="roadmap-stage-title">Creadores de Ideas</h3>
+            <p class="roadmap-text">Diseño de interfaces reales (UX/UI), lógica estructurada en bloques avanzados y primer acercamiento al código con Python.</p>
+          </div>
+        </div>
+        <!-- Etapa 3 -->
+        <div class="roadmap-item reveal">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-content">
+            <span class="roadmap-age">13-15 AÑOS</span>
+            <h3 class="roadmap-stage-title">Desarrolladores</h3>
+            <p class="roadmap-text">Programación web interactiva (HTML, CSS, JS), videojuegos completos de física avanzada y manejo ágil con Git.</p>
+          </div>
+        </div>
+        <!-- Etapa 4 -->
+        <div class="roadmap-item reveal">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-content">
+            <span class="roadmap-age">16+ AÑOS</span>
+            <h3 class="roadmap-stage-title">Capacitaciones Nubex</h3>
+            <p class="roadmap-text">Especialización técnica profesional robusta en arquitecturas robustas y entornos empresariales.</p>
+          </div>
+        </div>
+        <!-- Etapa 5 -->
+        <div class="roadmap-item reveal">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-content">
+            <span class="roadmap-age">PERFIL FINAL</span>
+            <h3 class="roadmap-stage-title">Desarrollador Full Stack</h3>
+            <p class="roadmap-text">Capacidad total para diseñar, construir, documentar y desplegar soluciones de software profesionales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       7. PROGRAMAS DE FORMACIÓN (4 BLOQUES COMPLETOS)
+       ========================================= -->
+  <section class="section-padding bg-light-section light-section" id="programas">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Nuestras Rutas</span>
+        <h2 class="section-title">Programas Educativos</h2>
+        <p class="section-subtitle">Rutas completas, detalladas y estructuradas por edades para garantizar el éxito del aprendizaje.</p>
+      </div>
+
+      <!-- =========================================
+           PROGRAMA 1: EXPLORADORES DIGITALES (7-9 AÑOS)
+           ========================================= -->
+      <div class="program-block reveal">
+        <!-- Banner del Programa -->
+        <div class="program-banner-container">
+          <!-- =======================================================
+               === REEMPLAZAR BANNER PROGRAMA 1 AQUÍ ===
+               ======================================================= -->
+          <img src="/images/program_exploradores_banner_1784556589802.jpg" alt="Exploradores Digitales Banner" referrerPolicy="no-referrer">
+          <div class="program-banner-overlay">
+            <div class="program-header-info">
+              <span class="program-badge">NUBEX KIDS</span>
+              <h3 class="program-title">Exploradores Digitales</h3>
+              <p class="program-age-tag">Edad recomendada: 7 a 9 años</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenido Detallado -->
+        <div class="program-content">
+          <div class="program-main-details">
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                Objetivo del Programa
+              </h4>
+              <p style="color: var(--text-dark-muted);">
+                Despertar el interés por la tecnología convirtiendo a los niños de consumidores pasivos a creadores digitales interactivos mediante un aprendizaje estructurado y sumamente lúdico que sienta las bases del pensamiento computacional lógico.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                Plan Curricular por Etapas (¿Qué aprenderán?)
+              </h4>
+              <ul class="detail-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 1 - Explorador (Scratch Junior):</strong> Programación básica basada en bloques de colores, secuenciación lógica elemental, coordinación espacial y animación interactiva simple de personajes.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 2 - Diseñador (Tinkercad, Canva):</strong> Diseño de mundos y personajes detallados, modelado espacial en tres dimensiones (3D) y desarrollo de la creatividad visual aplicada a la tecnología.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 3 - Constructor (Scratch):</strong> Creación de juegos completos con reglas complejas de juego, control del estado, definición de variables lógicas y retos algorítmicos.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 4 - Programador (Scratch Pro):</strong> Profundización en el pensamiento computacional avanzado mediante algoritmos refinados, estructuras de control iterativo y depuración lógica de problemas.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 5 - Inventor (micro:bit):</strong> Creación de inventos interactivos que integran robótica básica y principios de Inteligencia Artificial mediante prototipado con hardware escolar educativo, electrónica escolar y mini-modelos de IA.</div>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 22 22 22 12 2"/></svg>
+                ¿Qué construirán y presentarán?
+              </h4>
+              <p style="color: var(--text-dark-muted);">
+                Desarrollarán su primer videojuego web completamente funcional en Scratch, maquetarán su primer diseño de personaje modelado en 3D listo para impresión en Tinkercad, y diseñarán un prototipo automatizado de robótica interactiva con la tarjeta micro:bit enfocado en solucionar problemas de su vida cotidiana.
+              </p>
+            </div>
+          </div>
+
+          <!-- Lateral / Sidebar del Programa -->
+          <div class="program-sidebar">
+            <div>
+              <h5 class="sidebar-item-title">Herramientas</h5>
+              <div class="tech-badges-container">
+                <span class="tech-badge-pill">Scratch Junior</span>
+                <span class="tech-badge-pill">Scratch</span>
+                <span class="tech-badge-pill">Tinkercad</span>
+                <span class="tech-badge-pill">Canva</span>
+                <span class="tech-badge-pill">micro:bit</span>
+              </div>
+            </div>
+
+            <div>
+              <h5 class="sidebar-item-title">Competencias Clave</h5>
+              <div class="competency-tags">
+                <span class="competency-tag">Pensamiento Computacional</span>
+                <span class="competency-tag">Creatividad Espacial 3D</span>
+                <span class="competency-tag">Lógica Secuencial</span>
+                <span class="competency-tag">Resolución de Problemas</span>
+              </div>
+            </div>
+
+            <div class="program-actions">
+              <!-- =======================================================
+                   === REEMPLAZAR PDF PROGRAMA 1 AQUÍ ===
+                   ======================================================= -->
+              <a href="javascript:void(0)" class="btn btn-outline-dark btn-sm btn-plan-estudios" data-program="exploradores">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Plan de Estudios (PDF)
+              </a>
+              <a href="#solicitar-admision" class="btn btn-primary btn-sm btn-inscribirme" data-program-value="prog1">Quiero Inscribirme</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================================
+           PROGRAMA 2: CREADORES DE IDEAS (10-12 AÑOS)
+           ========================================= -->
+      <div class="program-block reveal">
+        <!-- Banner del Programa -->
+        <div class="program-banner-container">
+          <!-- =======================================================
+               === REEMPLAZAR BANNER PROGRAMA 2 AQUÍ ===
+               ======================================================= -->
+          <img src="/images/program_creadores_banner_1784556604210.jpg" alt="Creadores de Ideas Banner" referrerPolicy="no-referrer">
+          <div class="program-banner-overlay">
+            <div class="program-header-info">
+              <span class="program-badge">NUBEX KIDS</span>
+              <h3 class="program-title">Creadores de Ideas</h3>
+              <p class="program-age-tag">Edad recomendada: 10 a 12 años</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenido Detallado -->
+        <div class="program-content">
+          <div class="program-main-details">
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                Objetivo del Programa
+              </h4>
+              <p style="color: var(--text-dark-muted);">
+                Aprender a observar problemas reales del entorno cotidiano de las personas, diseñar interfaces funcionales y codificar proyectos integrando lógica interactiva, principios prácticos de Inteligencia Artificial e Internet de las Cosas (IoT).
+              </p>
+            </div>
+
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                Plan Curricular por Etapas (¿Qué aprenderán?)
+              </h4>
+              <ul class="detail-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 1 - Explorador de Ideas:</strong> Análisis y observación detallada de problemas del mundo real para conceptualizar soluciones lógicas y maquetar el primer boceto o prototipo inicial de la idea.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 2 - Diseño de Apps y Videojuegos (Figma, Canva):</strong> Diseño centrado en la usabilidad, interfaces de usuario profesionales (UX/UI), flujos de navegación intuitivos y maquetación de proyectos visuales.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 3 - Constructor de Proyectos (Scratch):</strong> Construcción de sistemas complejos interactivos aplicando condicionales lógicas avanzadas, variables estructurales, bucles anidados y flujos de lógica visual.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 4 - Introducción a Código Real (Python):</strong> Transición lógica y gradual de la programación en bloques a la programación textual estructurada utilizando Python, algoritmos esenciales de flujo de control y estructuras de datos.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 5 - Joven Innovador (IoT, IA):</strong> Integración de modelos interactivos con Inteligencia Artificial aplicada (clasificadores de imagen, sonido y texto) y conceptos prácticos de robótica escolar conectada a internet.</div>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 22 22 22 12 2"/></svg>
+                ¿Qué construirán y presentarán?
+              </h4>
+              <p style="color: var(--text-dark-muted);">
+                Desarrollarán su primer diseño de interfaz móvil en Figma enfocado en una problemática social, programarán scripts algorítmicos robustos utilizando Python aplicados al procesamiento de información básica y completarán un sistema automatizado inteligente que utiliza sensores para el hogar de forma colaborativa.
+              </p>
+            </div>
+          </div>
+
+          <!-- Lateral / Sidebar del Programa -->
+          <div class="program-sidebar">
+            <div>
+              <h5 class="sidebar-item-title">Herramientas</h5>
+              <div class="tech-badges-container">
+                <span class="tech-badge-pill">Figma</span>
+                <span class="tech-badge-pill">Python</span>
+                <span class="tech-badge-pill">Canva</span>
+                <span class="tech-badge-pill">Scratch</span>
+                <span class="tech-badge-pill">Teachable Machine</span>
+              </div>
+            </div>
+
+            <div>
+              <h5 class="sidebar-item-title">Competencias Clave</h5>
+              <div class="competency-tags">
+                <span class="competency-tag">Empatía y Diseño (Design Thinking)</span>
+                <span class="competency-tag">Lógica Textual en Python</span>
+                <span class="competency-tag">Desarrollo de Interfaces UX/UI</span>
+                <span class="competency-tag">Trabajo en Equipo Colaborativo</span>
+              </div>
+            </div>
+
+            <div class="program-actions">
+              <!-- =======================================================
+                   === REEMPLAZAR PDF PROGRAMA 2 AQUÍ ===
+                   ======================================================= -->
+              <a href="javascript:void(0)" class="btn btn-outline-dark btn-sm btn-plan-estudios" data-program="creadores">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Plan de Estudios (PDF)
+              </a>
+              <a href="#solicitar-admision" class="btn btn-primary btn-sm btn-inscribirme" data-program-value="prog2">Quiero Inscribirme</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================================
+           PROGRAMA 3: DESARROLLADORES (13-15 AÑOS)
+           ========================================= -->
+      <div class="program-block reveal">
+        <!-- Banner del Programa -->
+        <div class="program-banner-container">
+          <!-- =======================================================
+               === REEMPLAZAR BANNER PROGRAMA 3 AQUÍ ===
+               ======================================================= -->
+          <img src="/images/program_developers_banner_1784556619810.jpg" alt="Desarrolladores Banner" referrerPolicy="no-referrer">
+          <div class="program-banner-overlay">
+            <div class="program-header-info">
+              <span class="program-badge">NUBEX KIDS</span>
+              <h3 class="program-title">Desarrolladores</h3>
+              <p class="program-age-tag">Edad recomendada: 13 a 15 años</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenido Detallado -->
+        <div class="program-content">
+          <div class="program-main-details">
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                Objetivo del Programa
+              </h4>
+              <p style="color: var(--text-dark-muted);">
+                Adquirir fundamentos de ingeniería de software creando sitios web modernos e interactivos que consumen datos, diseñando aplicaciones responsive y programando videojuegos interactivos profesionales basados en código real.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                Plan Curricular por Etapas (¿Qué aprenderán?)
+              </h4>
+              <ul class="detail-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 1 - Pensamiento de Desarrollador (Figma, Trello):</strong> Diseño de software profesional partiendo de problemas concretos de usuarios reales, modelado de casos de uso y planificación de un MVP (Mínimo Producto Viable).</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 2 - Desarrollador Frontend (HTML5, CSS3, JavaScript):</strong> Maquetación de sitios web modernos semánticos y desarrollo de lógica interactiva responsive, estilizada mediante animaciones y responsive design.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 3 - Constructor de Juegos (Phaser.js, Godot Engine):</strong> Desarrollo completo de mecánicas de juego en 2D basadas en eventos lógicos, bucle principal de renderizado (Game Loop), detección de colisiones y física.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 4 - Desarrollador de Aplicaciones (CRUD, APIs):</strong> Creación de aplicaciones web dinámicas conectadas con fuentes de datos, consumo de APIs externas públicas y envío y procesamiento de datos complejos.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Etapa 5 - Desarrollador de Productos (Testing, GitHub):</strong> Control de versiones profesional mediante Git y GitHub, pruebas de rendimiento del código y presentación pulida ante la academia del proyecto final.</div>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 22 22 22 12 2"/></svg>
+                ¿Qué construirán y presentarán?
+              </h4>
+              <p style="color: var(--text-dark-muted);">
+                Desplegarán un sitio web interactivo moderno en GitHub Pages que interactúa dinámicamente con una API de datos, desarrollarán un juego arcade web utilizando Phaser.js y liderarán la planeación de software modular colaborativo en entornos simulados de desarrollo profesional.
+              </p>
+            </div>
+          </div>
+
+          <!-- Lateral / Sidebar del Programa -->
+          <div class="program-sidebar">
+            <div>
+              <h5 class="sidebar-item-title">Herramientas</h5>
+              <div class="tech-badges-container">
+                <span class="tech-badge-pill">HTML5 / CSS3</span>
+                <span class="tech-badge-pill">JavaScript (ES6)</span>
+                <span class="tech-badge-pill">Phaser.js</span>
+                <span class="tech-badge-pill">Git / GitHub</span>
+                <span class="tech-badge-pill">Figma / Trello</span>
+              </div>
+            </div>
+
+            <div>
+              <h5 class="sidebar-item-title">Competencias Clave</h5>
+              <div class="competency-tags">
+                <span class="competency-tag">Ingeniería Web Estructurada</span>
+                <span class="competency-tag">Desarrollo de Game Loops</span>
+                <span class="competency-tag">Consumo de APIs REST</span>
+                <span class="competency-tag">Control de Versiones Profesional</span>
+              </div>
+            </div>
+
+            <div class="program-actions">
+              <!-- =======================================================
+                   === REEMPLAZAR PDF PROGRAMA 3 AQUÍ ===
+                   ======================================================= -->
+              <a href="javascript:void(0)" class="btn btn-outline-dark btn-sm btn-plan-estudios" data-program="developers">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Plan de Estudios (PDF)
+              </a>
+              <a href="#solicitar-admision" class="btn btn-primary btn-sm btn-inscribirme" data-program-value="prog3">Quiero Inscribirme</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================================
+           PROGRAMA 4: NUBEX ACADEMY (16+ AÑOS)
+           ========================================= -->
+      <div class="program-block reveal">
+        <!-- Banner del Programa -->
+        <div class="program-banner-container">
+          <!-- =======================================================
+               === REEMPLAZAR BANNER PROGRAMA 4 AQUÍ ===
+               ======================================================= -->
+          <img src="/images/program_academy_banner_1784556633454.jpg" alt="Nubex Academy Banner" referrerPolicy="no-referrer">
+          <div class="program-banner-overlay">
+            <div class="program-header-info">
+              <span class="program-badge">CAPACITACIONES NUBEX</span>
+              <h3 class="program-title">Formación Técnica Profesional</h3>
+              <p class="program-age-tag hide-on-mobile">Edad recomendada: 16 años en adelante</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenido Detallado -->
+        <div class="program-content">
+          <div class="program-main-details">
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                Objetivo del Programa
+              </h4>
+              <p style="color: var(--text-dark-muted);">
+                Capacitación técnica integral y exhaustiva orientada al mercado corporativo internacional para formar Desarrolladores Full Stack capaces de diseñar, codificar, documentar y desplegar aplicaciones web robustas de calidad empresarial.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                Plan Curricular Detallado (¿Qué aprenderán?)
+              </h4>
+              <ul class="detail-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Lógica y Algoritmos:</strong> Pensamiento analítico profundo, algoritmos de ordenamiento, complejidad temporal/espacial y estructuras de datos dinámicas avanzadas.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Java Fundamentals & Programación Orientada a Objetos:</strong> Clases, objetos, métodos, encapsulamiento, herencia, abstracción, polimorfismo, interfaces y manejo robusto de excepciones técnicas.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Bases de Datos Relacionales (SQL Server):</strong> Creación y modelado de esquemas lógicos, relaciones de entidad, operaciones complejas CRUD, JOINS, subconsultas avanzadas y optimización de indexación.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Backend Development (Spring Boot):</strong> Creación de APIs REST seguras y de alto rendimiento utilizando Java y el framework de Spring Boot. Gestión estructurada en capas (Controller, Service, Repository), persistencia de datos relacionales, inyección de dependencias, DTOs, validaciones de datos estructurados e integración completa y documentación interactiva mediante Swagger/OpenAPI y Maven.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Frontend Development (Angular):</strong> Arquitectura SPA modularizada, componentes estructurados, directivas lógicas, inyección de servicios asíncronos, enrutamiento dinámico y consumo dinámico de REST APIs con un diseño responsive elegante mediante HTML5 y CSS3.</div>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <div><strong>Despliegue y Herramientas (Docker):</strong> Contenerización de aplicaciones robustas mediante Docker, unificación del ecosistema local de desarrollo con entornos productivos en la nube.</div>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="detail-section-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 22 22 22 12 2"/></svg>
+                Proyecto Integrador
+              </h4>
+              <p style="color: var(--text-dark-muted);">
+                Como hito final del programa, los estudiantes colaborarán de forma ágil para desarrollar un <strong>Sistema de Ventas Empresarial</strong> completo desde cero, que incorpore autenticación, control de inventario, pasarela de transacciones ficticia, reportería en tiempo real y despliegue automatizado. Aplicarán metodologías ágiles (Scrum), desarrollo de código limpio y sólido (Clean Code), y mejores prácticas de la industria.
+              </p>
+            </div>
+          </div>
+
+          <!-- Lateral / Sidebar del Programa -->
+          <div class="program-sidebar">
+            <div>
+              <h5 class="sidebar-item-title">Tecnologías</h5>
+              <div class="tech-badges-container">
+                <span class="tech-badge-pill">Java</span>
+                <span class="tech-badge-pill">Spring Boot</span>
+                <span class="tech-badge-pill">Angular</span>
+                <span class="tech-badge-pill">SQL Server</span>
+                <span class="tech-badge-pill">Docker</span>
+                <span class="tech-badge-pill">Git / GitHub</span>
+              </div>
+            </div>
+
+            <div>
+              <h5 class="sidebar-item-title">Competencias Clave</h5>
+              <div class="competency-tags">
+                <span class="competency-tag">Arquitectura de Software en Capas</span>
+                <span class="competency-tag">Ingeniería de APIs REST</span>
+                <span class="competency-tag">Diseño de Interfaces Modulares</span>
+                <span class="competency-tag">Metodologías Ágiles (Scrum)</span>
+              </div>
+            </div>
+
+            <div class="program-actions">
+              <!-- =======================================================
+                   === REEMPLAZAR PDF PROGRAMA 4 AQUÍ ===
+                   ======================================================= -->
+              <a href="javascript:void(0)" class="btn btn-outline-dark btn-sm btn-plan-estudios" data-program="academia">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Plan de Estudios (PDF)
+              </a>
+              <a href="#solicitar-admision" class="btn btn-primary btn-sm btn-inscribirme" data-program-value="prog4">Solicitar Información</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       8. TARJETAS DE TECNOLOGÍAS
+       ========================================= -->
+  <section class="section-padding bg-dark-section dark-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Herramientas</span>
+        <h2 class="section-title">Tecnologías que Dominarás</h2>
+        <p class="section-subtitle">Aprende con los lenguajes, frameworks y herramientas que demanda el mercado tecnológico global.</p>
+      </div>
+
+      <div class="tech-grid">
+        <!-- Java -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <span class="tech-card-name">Java</span>
+        </div>
+        <!-- Spring Boot -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span class="tech-card-name">Spring Boot</span>
+        </div>
+        <!-- Angular -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 18 20 12 22 6 20 2 8.5"/></svg>
+          </div>
+          <span class="tech-card-name">Angular</span>
+        </div>
+        <!-- HTML5 -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span class="tech-card-name">HTML5</span>
+        </div>
+        <!-- CSS3 -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <span class="tech-card-name">CSS3</span>
+        </div>
+        <!-- JavaScript -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+          </div>
+          <span class="tech-card-name">JavaScript</span>
+        </div>
+        <!-- Git -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 15V9a4 4 0 0 0-4-4H9"/><path d="M6 9v6"/></svg>
+          </div>
+          <span class="tech-card-name">Git</span>
+        </div>
+        <!-- GitHub -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </div>
+          <span class="tech-card-name">GitHub</span>
+        </div>
+        <!-- SQL Server -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+          </div>
+          <span class="tech-card-name">SQL Server</span>
+        </div>
+        <!-- Docker -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="21" x2="22" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <span class="tech-card-name">Docker</span>
+        </div>
+        <!-- Swagger -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <span class="tech-card-name">Swagger</span>
+        </div>
+        <!-- Postman -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <span class="tech-card-name">Postman</span>
+        </div>
+        <!-- Maven -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <span class="tech-card-name">Maven</span>
+        </div>
+        <!-- VS Code -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          </div>
+          <span class="tech-card-name">VS Code</span>
+        </div>
+        <!-- IntelliJ IDEA -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+          </div>
+          <span class="tech-card-name">IntelliJ IDEA</span>
+        </div>
+        <!-- Scratch -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/><path d="M12 8a4 4 0 1 1-4 4"/></svg>
+          </div>
+          <span class="tech-card-name">Scratch</span>
+        </div>
+        <!-- Scratch Junior -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <span class="tech-card-name">Scratch Junior</span>
+        </div>
+        <!-- GDevelop -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+          <span class="tech-card-name">GDevelop</span>
+        </div>
+        <!-- Godot -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="8" cy="11" r="1"/><circle cx="16" cy="11" r="1"/><path d="M12 15c-1.5 0-3-.5-3-1.5h6c0 1-1.5 1.5-3 1.5z"/></svg>
+          </div>
+          <span class="tech-card-name">Godot</span>
+        </div>
+        <!-- Phaser -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <span class="tech-card-name">Phaser</span>
+        </div>
+        <!-- Figma -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 0 1 0 7H12V2z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/><path d="M12 9h3.5a3.5 3.5 0 0 1 3.5 3.5v0a3.5 3.5 0 0 1-3.5 3.5H12V9z"/><path d="M8.5 16H12v3.5a3.5 3.5 0 0 1-7 0v0a3.5 3.5 0 0 1 3.5-3.5z"/></svg>
+          </div>
+          <span class="tech-card-name">Figma</span>
+        </div>
+        <!-- Penpot -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"/></svg>
+          </div>
+          <span class="tech-card-name">Penpot</span>
+        </div>
+        <!-- Canva -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4c0-.5.2-1 .6-1.4C5 2.2 5.5 2 6 2h12c.5 0 1 .2 1.4.6.4.4.6.9.6 1.4v18l-7-4-7 4z"/></svg>
+          </div>
+          <span class="tech-card-name">Canva</span>
+        </div>
+        <!-- PixilArt -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+          </div>
+          <span class="tech-card-name">PixilArt</span>
+        </div>
+        <!-- Tinkercad -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <span class="tech-card-name">Tinkercad</span>
+        </div>
+        <!-- Teachable Machine -->
+        <div class="tech-card reveal stagger-reveal">
+          <div class="tech-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <span class="tech-card-name">Teachable Machine</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       9. METODOLOGÍA (CONECTADA VISUALMENTE)
+       ========================================= -->
+  <section class="section-padding bg-light-section light-section" id="metodologia">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Aprendizaje Activo</span>
+        <h2 class="section-title">Nuestra Metodología</h2>
+        <p class="section-subtitle">Alineamos el aprendizaje de la ingeniería mediante una dinámica iterativa estructurada que asegura comprensión y autonomía.</p>
+      </div>
+
+      <div class="metodologia-steps">
+        <!-- Paso 1 -->
+        <div class="metodologia-step reveal stagger-reveal">
+          <span class="step-num">01</span>
+          <div class="step-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <h3 class="step-title">Paso 1</h3>
+          <p class="step-desc">Se plantea un reto lógico o problema contextualizado del mundo real.</p>
+        </div>
+        <!-- Paso 2 -->
+        <div class="metodologia-step reveal stagger-reveal">
+          <span class="step-num">02</span>
+          <div class="step-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3 class="step-title">Paso 2</h3>
+          <p class="step-desc">Se aprende la teoría necesaria estructurada de forma incremental.</p>
+        </div>
+        <!-- Paso 3 -->
+        <div class="metodologia-step reveal stagger-reveal">
+          <span class="step-num">03</span>
+          <div class="step-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="step-title">Paso 3</h3>
+          <p class="step-desc">Se construye un proyecto real basado en código o bloques funcionales.</p>
+        </div>
+        <!-- Paso 4 -->
+        <div class="metodologia-step reveal stagger-reveal">
+          <span class="step-num">04</span>
+          <div class="step-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="step-title">Paso 4</h3>
+          <p class="step-desc">Se prueba el sistema minuciosamente para validar su lógica de flujo.</p>
+        </div>
+        <!-- Paso 5 -->
+        <div class="metodologia-step reveal stagger-reveal">
+          <span class="step-num">05</span>
+          <div class="step-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+          </div>
+          <h3 class="step-title">Paso 5</h3>
+          <p class="step-desc">Se mejora el código aplicando principios sólidos y optimización.</p>
+        </div>
+        <!-- Paso 6 -->
+        <div class="metodologia-step reveal stagger-reveal">
+          <span class="step-num">06</span>
+          <div class="step-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="step-title">Paso 6</h3>
+          <p class="step-desc">Se presenta y defiende el proyecto final ante la comunidad de mentores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       10. PROYECTOS DE ESTUDIANTES (GALERÍA GRID)
+       ========================================= -->
+  <section class="section-padding bg-light-section light-section" id="proyectos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Logros Reales</span>
+        <h2 class="section-title">Proyectos de Estudiantes</h2>
+        <p class="section-subtitle">Explora las increíbles creaciones desarrolladas de forma autónoma por nuestros alumnos de Capacitaciones Nubex.</p>
+      </div>
+
+      <div class="proyectos-grid">
+        <!-- Proyecto 1 -->
+        <!-- =======================================================
+             === REEMPLAZAR PROYECTO 1 AQUÍ ===
+             ======================================================= -->
+        <div class="proyecto-card reveal stagger-reveal">
+          <div class="proyecto-img">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=600&auto=format&fit=crop" alt="Proyecto Arcade Phaser">
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-tag">Desarrolladores (13-15 años)</span>
+            <h3 class="proyecto-name">NeoRunner Arcade</h3>
+            <p class="proyecto-desc">Un videojuego web interactivo de plataformas en 2D desarrollado con Phaser.js que cuenta con mecánicas avanzadas de salto, recolección de monedas y niveles dinámicos.</p>
+            <div class="proyecto-footer">
+              <a href="#" class="btn btn-outline-dark btn-sm">Ver Proyecto</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <!-- =======================================================
+             === REEMPLAZAR PROYECTO 2 AQUÍ ===
+             ======================================================= -->
+        <div class="proyecto-card reveal stagger-reveal">
+          <div class="proyecto-img">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop" alt="Proyecto Ventas Java">
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-tag">Capacitaciones Nubex (16+ años)</span>
+            <h3 class="proyecto-name">ERP Ventas Pro</h3>
+            <p class="proyecto-desc">Sistema de control de inventario y facturación empresarial Full Stack desarrollado en capas utilizando Java, Spring Boot para APIs REST, SQL Server y cliente responsivo en Angular.</p>
+            <div class="proyecto-footer">
+              <a href="#" class="btn btn-outline-dark btn-sm">Ver Proyecto</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <!-- =======================================================
+             === REEMPLAZAR PROYECTO 3 AQUÍ ===
+             ======================================================= -->
+        <div class="proyecto-card reveal stagger-reveal">
+          <div class="proyecto-img">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=600&auto=format&fit=crop" alt="Proyecto Domótica IoT">
+          </div>
+          <div class="proyecto-info">
+            <span class="proyecto-tag">Creadores de Ideas (10-12 años)</span>
+            <h3 class="proyecto-name">EcoHome Intelligent</h3>
+            <p class="proyecto-desc">Maquetación de aplicación domótica interactiva para simular el control automatizado de luminarias y riego ecológico utilizando Python y sensores escolares inteligentes micro:bit.</p>
+            <div class="proyecto-footer">
+              <a href="#" class="btn btn-outline-dark btn-sm">Ver Proyecto</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       11. TESTIMONIOS (TARJETAS EDITABLES)
+       ========================================= -->
+  <section class="section-padding bg-dark-section dark-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Casos de Éxito</span>
+        <h2 class="section-title">Lo que dicen las Familias</h2>
+        <p class="section-subtitle">Descubre cómo Capacitaciones Nubex está transformando positivamente el desarrollo lógico y futuro profesional de sus estudiantes.</p>
+      </div>
+
+      <div class="testimonios-grid">
+        <!-- Testimonio 1 -->
+        <!-- =======================================================
+             === REEMPLAZAR TESTIMONIO 1 AQUÍ ===
+             ======================================================= -->
+        <div class="testimonio-card reveal stagger-reveal">
+          <p class="testimonio-text">
+            "Mi hijo de 8 años empezó en Exploradores Digitales. Verlo programar su propio videojuego y modelar en 3D ha sido asombroso. Estimula muchísimo su concentración y creatividad escolar."
+          </p>
+          <div class="testimonio-author">
+            <div class="author-avatar">
+              <!-- Reemplazar foto fácilmente -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Carolina Gómez</h4>
+              <span class="author-program">Madre de Mateo (8 años)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 2 -->
+        <!-- =======================================================
+             === REEMPLAZAR TESTIMONIO 2 AQUÍ ===
+             ======================================================= -->
+        <div class="testimonio-card reveal stagger-reveal">
+          <p class="testimonio-text">
+            "La transición de bloques a código en Python con Creadores de Ideas fue perfecta. La metodología de proyectos reales los mantiene totalmente motivados a resolver problemas por su cuenta."
+          </p>
+          <div class="testimonio-author">
+            <div class="author-avatar">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Andrés Chaves</h4>
+              <span class="author-program">Padre de Sofía (11 años)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 3 -->
+        <!-- =======================================================
+             === REEMPLAZAR TESTIMONIO 3 AQUÍ ===
+             ======================================================= -->
+        <div class="testimonio-card reveal stagger-reveal">
+          <p class="testimonio-text">
+            "Inicié la formación técnica profesional de Capacitaciones Nubex con 17 años y hoy, a mis 18, ya obtuve mi primer puesto laboral junior gracias al robusto portafolio de proyectos que construí."
+          </p>
+          <div class="testimonio-author">
+            <div class="author-avatar">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Esteban Martínez</h4>
+              <span class="author-program">Egresado de Capacitaciones Nubex</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========================================
+       13. PREGUNTAS FRECUENTES (FAQ ACCORDION)
+       ========================================= -->
+  <section class="section-padding bg-dark-section dark-section" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Dudas Comunes</span>
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+        <p class="section-subtitle">Encuentra respuestas rápidas a los interrogantes habituales de padres y alumnos interesados.</p>
+      </div>
+
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger">
+            ¿Necesitan conocimientos previos?
+            <span class="faq-icon-wrapper">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              No, absolutamente ninguno. Nuestras rutas de aprendizaje están diseñadas detalladamente para iniciar de manera intuitiva y lúdica desde lo más básico (en bloques en el caso de los niños), estructurando la dificultad técnica paulatinamente a medida que adquieren confianza lógica.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger">
+            ¿Las herramientas utilizadas son gratuitas?
+            <span class="faq-icon-wrapper">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Sí, todas las herramientas que empleamos en el aula (Scratch, Figma, Tinkercad, Python, VS Code, Spring Boot, Angular, etc.) son de código abierto, gratuitas o cuentan con planes educativos integrales sin costo para las familias.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger">
+            ¿Las clases son presenciales o virtuales?
+            <span class="faq-icon-wrapper">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Ofrecemos esquemas totalmente híbridos y flexibles. Contamos con clases síncronas en vivo online dirigidas por mentores especializados y dinámicas presenciales localizadas de trabajo práctico grupal para optimizar el trabajo colaborativo.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger">
+            ¿Cómo se realizan y evalúan los proyectos?
+            <span class="faq-icon-wrapper">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Los proyectos se evalúan bajo rúbricas de portafolio que evalúan la funcionalidad del código, la usabilidad de la interfaz (UX), la limpieza técnica algorítmica y la destreza expositiva de oratoria del alumno en sus presentaciones finales.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger">
+            ¿Qué edades aceptan en la academia?
+            <span class="faq-icon-wrapper">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Nuestros programas abarcan desde niños de 7 años en adelante. Contamos con grupos separados por desarrollo madurativo: de 7 a 9 años, de 10 a 12 años, de 13 a 15 años, y nuestra academia técnica superior profesional de 16 años en adelante.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger">
+            ¿Qué necesito para comenzar las clases?
+            <span class="faq-icon-wrapper">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Solo requieres una computadora personal (Laptop o PC) con conexión a internet estable, cámara web para dinámicas síncronas en vivo y, por supuesto, mucha curiosidad por crear soluciones tecnológicas.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       14. LLAMADA A LA ACCIÓN FINAL
+       ========================================= -->
+  <section class="section-padding final-cta">
+    <div class="container cta-container reveal">
+      <h2 class="cta-title">Comienza hoy tu camino en el desarrollo de software.</h2>
+      <p class="cta-text">Formamos a los creadores de tecnología del futuro con metodologías ágiles de nivel internacional. Solicita información sin compromisos.</p>
+      <div class="cta-buttons">
+        <a href="#solicitar-admision" class="btn btn-primary">Inscribirme Ahora</a>
+        <a href="#programas" class="btn btn-secondary">Explorar Planes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       15. CONTACTO & FORMULARIO (EDICIÓN DIRECTA)
+       ========================================= -->
+  <section class="section-padding bg-light-section light-section contact-section" id="contacto">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Hablemos</span>
+        <h2 class="section-title">¿Listo para iniciar? Contáctanos</h2>
+        <p class="section-subtitle">Conversa directamente con nuestro equipo de admisiones para resolver cualquier inquietud personalizada.</p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Tarjetas de Información -->
+        <!-- =======================================================
+             === REEMPLAZAR CONTACTO ADMISIONES AQUÍ ===
+             ======================================================= -->
+        <div class="contact-info-cards reveal">
+          <!-- Persona de Contacto -->
+          <div class="contact-card">
+            <div class="contact-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="contact-card-content">
+              <span class="contact-card-label">Asesor de Admisiones</span>
+              <h3 class="contact-card-title">José Chavarro</h3>
+              <p class="contact-card-value" style="font-size: 0.95rem; color: var(--text-dark-muted);">Director de Orientación Vocacional y Soporte a Familias.</p>
+            </div>
+          </div>
+
+          <!-- Celular -->
+          <div class="contact-card">
+            <div class="contact-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-card-content">
+              <span class="contact-card-label">Teléfono / WhatsApp</span>
+              <h3 class="contact-card-title"><a href="https://wa.me/573125964567" target="_blank" style="color: var(--primary);">+57 312 596 4567</a></h3>
+              <p class="contact-card-value" style="font-size: 0.95rem; color: var(--text-dark-muted);">Escríbenos o llámanos directamente en horario escolar.</p>
+            </div>
+          </div>
+
+          <!-- Correo -->
+          <div class="contact-card">
+            <div class="contact-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-card-content">
+              <span class="contact-card-label">Email Institucional</span>
+              <h3 class="contact-card-title"><a href="mailto:josechavarrorojas@gmail.com" style="color: var(--primary);">josechavarrorojas@gmail.com</a></h3>
+              <p class="contact-card-value" style="font-size: 0.95rem; color: var(--text-dark-muted);">Soporte, facturación e inscripciones formales.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario Interactivo -->
+        <div class="contact-form-container reveal reveal-right" id="solicitar-admision">
+          <h3 class="contact-form-title">Solicitar Admisión</h3>
+          <p class="contact-form-subtitle">Completa el formulario y nos contactaremos para agendar una sesión diagnóstica gratuita.</p>
+          
+          <form id="nubexForm">
+            <div class="form-grid">
+              <div class="form-group full-width">
+                <label for="programa-select" class="form-label">Programa de Interés *</label>
+                <select id="programa-select" class="form-control" required>
+                  <option value="prog1">Exploradores Digitales (7-9 años)</option>
+                  <option value="prog2">Creadores de Ideas (10-12 años)</option>
+                  <option value="prog3">Desarrolladores (13-15 años)</option>
+                  <option value="prog4">Capacitaciones Nubex (16+ años)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="nombre" class="form-label">Nombre del Estudiante *</label>
+                <input type="text" id="nombre" class="form-control" placeholder="Ej: Mateo Gómez" required>
+              </div>
+
+              <div class="form-group" id="group-acudiente">
+                <label for="acudiente" class="form-label" id="label-acudiente">Nombre del Acudiente / Tutor *</label>
+                <input type="text" id="acudiente" class="form-control" placeholder="Ej: María Pérez" required>
+                <span class="form-help-text" id="help-acudiente" style="font-size: 0.78rem; color: var(--text-dark-muted); margin-top: 2px;">Requerido para programas de menores de edad.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email de Contacto *</label>
+                <input type="email" id="email" class="form-control" placeholder="Ej: correo@ejemplo.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="celular" class="form-label">Teléfono / WhatsApp de Contacto *</label>
+                <input type="tel" id="celular" class="form-control" placeholder="Ej: 312 596 4567" required>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="ciudad" class="form-label">Ciudad / Ubicación *</label>
+                <input type="text" id="ciudad" class="form-control" placeholder="Ej: Bogotá, Cali, Medellín..." required>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="mensaje" class="form-label">Mensaje u Observaciones (Opcional)</label>
+                <textarea id="mensaje" class="form-control" placeholder="Escribe aquí cualquier consulta o detalle adicional..."></textarea>
+              </div>
+
+              <div class="form-group full-width">
+                <button type="submit" class="btn btn-primary form-submit-btn" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display: inline-block; vertical-align: middle;"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.003 5.324 5.328 0 12.008 0c3.233.001 6.271 1.258 8.56 3.549 2.289 2.291 3.544 5.333 3.541 8.566-.005 6.678-5.33 12.004-12.007 12.004-.002 0-.003 0-.005 0-1.997-.001-3.958-.512-5.7-1.483L0 24zm6.59-4.846c1.6.95 3.16 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.858.002-2.635-1.022-5.111-2.884-6.974C16.591 1.91 14.12 1.012 11.487 1.01c-5.438 0-9.863 4.42-9.867 9.859-.001 1.77.472 3.498 1.371 5.03l-.971 3.548 3.635-.953zM16.94 14.94c-.287-.143-1.697-.837-1.959-.933-.262-.096-.452-.143-.642.143-.19.285-.736.933-.903 1.121-.166.189-.333.213-.62.071-.287-.143-1.21-.446-2.305-1.424-.853-.76-1.428-1.7-1.595-1.984-.167-.285-.018-.439.125-.581.129-.128.287-.333.43-.5.143-.167.19-.285.287-.476.096-.19.048-.357-.024-.5-.071-.143-.642-1.547-.88-2.118-.231-.557-.466-.48-.642-.489-.166-.008-.357-.01-.548-.01-.19 0-.5.071-.762.357-.262.285-1 .976-1 2.38 0 1.405 1.022 2.761 1.165 2.951.143.19 2.012 3.072 4.875 4.314.681.296 1.213.473 1.627.605.684.217 1.307.186 1.8.113.55-.082 1.697-.693 1.937-1.363.24-.67.24-1.243.167-1.363-.072-.119-.262-.19-.549-.333z"/></svg>
+                  Enviar Solicitud vía WhatsApp
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       16. BOTÓN FLOTANTE DE WHATSAPP (SIEMPRE VISIBLE)
+       ========================================= -->
+  <!-- =======================================================
+       === REEMPLAZAR NÚMERO DE WHATSAPP FLOTANTE AQUÍ ===
+       Modifica '573125964567' por el número real que atenderá chats
+       ======================================================= -->
+  <a href="https://wa.me/573125964567?text=Hola%20Capacitaciones%20Nubex!%20Me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20programas%20de%20desarrollo." class="whatsapp-float" target="_blank" aria-label="Chat por WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </a>
+
+  <!-- =========================================
+       17. FOOTER
+       ========================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-layout">
+        <!-- Columna Marca -->
+        <div class="footer-brand">
+          <div class="logo-container">
+            <div class="logo-glow-wrapper">
+              <div class="logo-aura"></div>
+              <img src="https://res.cloudinary.com/uzu50olu/image/upload/f_auto,q_auto/Logo_Nubex" alt="Nubex Logo" class="brand-logo-img" width="30" height="30" loading="lazy" referrerPolicy="no-referrer">
+            </div>
+            <span class="logo-text" style="font-size: 1.25rem;">Capacitaciones <span>Nubex</span></span>
+          </div>
+          <p class="footer-desc">
+            Aprende creando. Construye el futuro. La plataforma de capacitaciones líder para formar a las mentes del mañana a través del desarrollo ágil real.
+          </p>
+          <div class="footer-socials">
+            <a href="https://nubex.dev" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Sitio Web Oficial Nubex" title="Sitio Web Oficial nubex.dev">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/joselito.chavarro" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook Joselito Chavarro" title="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/chavarrojoselito?igsh=MTFlOTgwdmJrOXMwaw==&igsi=MTFlOTgwdmJrOXMwaw==" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram Joselito Chavarro" title="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@joselitochavarro?_r=1&_t=ZS-98zLlMOgiNZ" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="TikTok Joselito Chavarro" title="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna Programas -->
+        <div>
+          <h4 class="footer-nav-title">Nuestros Programas</h4>
+          <ul class="footer-nav-links">
+            <li><a href="#programas" class="footer-nav-link">Exploradores Digitales (7-9 años)</a></li>
+            <li><a href="#programas" class="footer-nav-link">Creadores de Ideas (10-12 años)</a></li>
+            <li><a href="#programas" class="footer-nav-link">Desarrolladores (13-15 años)</a></li>
+            <li><a href="#programas" class="footer-nav-link">Capacitaciones Nubex (16+ años)</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna Enlaces -->
+        <div>
+          <h4 class="footer-nav-title">Institucional</h4>
+          <ul class="footer-nav-links">
+            <li><a href="#inicio" class="footer-nav-link">Inicio</a></li>
+            <li><a href="#roadmap" class="footer-nav-link">Roadmap del Alumno</a></li>
+            <li><a href="#metodologia" class="footer-nav-link">Metodología</a></li>
+            <li><a href="#faq" class="footer-nav-link">Preguntas Frecuentes</a></li>
+            <li><a href="https://nubex.dev" target="_blank" rel="noopener noreferrer" class="footer-nav-link" style="color: var(--primary-light);">Web Oficial (nubex.dev) ↗</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna Contacto -->
+        <div>
+          <h4 class="footer-nav-title">Contacto Directo</h4>
+          <div class="footer-contact-info">
+            <div class="footer-contact-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"/></svg>
+              <span><a href="https://nubex.dev" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">nubex.dev</a></span>
+            </div>
+            <div class="footer-contact-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <span>José Chavarro (Admisiones)</span>
+            </div>
+            <div class="footer-contact-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+57 312 596 4567</span>
+            </div>
+            <div class="footer-contact-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span><a href="mailto:josechavarrorojas@gmail.com" style="color: inherit; text-decoration: none;">josechavarrorojas@gmail.com</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Capacitaciones Nubex. Todos los derechos reservados.</p>
+        <p style="color: var(--text-light-muted);">Aprende creando. Construye el futuro.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts del Proyecto -->
+  <script type="module" src="/js/script.js"></script>
+</body>
+</html>
