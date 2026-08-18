@@ -1488,18 +1488,25 @@ function generatePdfDocument(programKey) {
       doc.setFillColor(r, g, b);
       doc.rect(0, 0, 210, 8, 'F');
 
-      // 2. Marca e icono
+      // 2. Marca e icono Nubex Oficial
       doc.setFillColor(15, 23, 42); // slate-900
-      doc.rect(20, 25, 12, 12, 'F');
+      doc.roundedRect(20, 24, 14, 14, 2.5, 2.5, 'F');
+      
+      // Letra N cyan / azul en la caja
       doc.setFont('helvetica', 'bold');
-      doc.setFontSize(14);
-      doc.setTextColor(255, 255, 255);
-      doc.text("C", 24, 33);
+      doc.setFontSize(11);
+      doc.setTextColor(56, 189, 248); // cyan-400
+      doc.text("N", 24.5, 34);
 
       doc.setFont('helvetica', 'bold');
-      doc.setFontSize(10);
+      doc.setFontSize(10.5);
       doc.setTextColor(15, 23, 42);
-      doc.text("Capacitaciones Nubex", 36, 32);
+      doc.text("Capacitaciones NUBEX", 38, 30);
+
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(6.5);
+      doc.setTextColor(2, 132, 199); // cyan-600
+      doc.text("SOFTWARE & CLOUD", 38, 35);
 
       // 3. Subtítulo decorativo
       doc.setFont('helvetica', 'bold');
@@ -1868,7 +1875,7 @@ function generatePdfDocument(programKey) {
       const chHeight = 40;
 
       const channels = [
-        { label: "SITIO WEB", val: "capacitaciones-nubex.ai.studio", desc: "Plataforma de Alumnos" },
+        { label: "SITIO WEB OFICIAL", val: "www.nubex.dev", desc: "Software & Cloud" },
         { label: "EMAIL CORPORATIVO", val: "jose@nubex.dev", desc: "Atención General" },
         { label: "WHATSAPP", val: "+57 (312) 596-4567", desc: "Admisiones Inmediatas" }
       ];

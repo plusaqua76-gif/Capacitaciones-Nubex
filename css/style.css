@@ -382,12 +382,16 @@ ul {
   justify-content: space-between;
 }
 
-/* --- Brand Logo & Glowing Aura --- */
+/* --- Official Nubex Brand Logo (Cloud + N + Circuit + </> + NUBEX Typography - Sin fondo) --- */
 .logo-container {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 12px;
   position: relative;
+  text-decoration: none;
+  background: transparent !important;
+  padding: 4px 0;
+  user-select: none;
 }
 
 .logo-glow-wrapper {
@@ -395,52 +399,311 @@ ul {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 38px;
-  height: 38px;
+  background: transparent !important;
+  flex-shrink: 0;
 }
 
+/* Aura ambiental etérea cyan/azul (sin bordes duros ni cajas) */
 .logo-aura {
   position: absolute;
-  inset: -3px;
-  background: linear-gradient(135deg, rgba(56, 189, 248, 0.35), rgba(37, 99, 235, 0.3), rgba(34, 211, 238, 0.35));
-  border-radius: 50%;
-  filter: blur(8px);
-  opacity: 0.75;
-  transition: opacity 0.3s ease, filter 0.3s ease;
+  inset: -6px;
+  background: radial-gradient(ellipse at 40% 50%, rgba(56, 189, 248, 0.45) 0%, rgba(37, 99, 235, 0.25) 55%, transparent 75%);
+  filter: blur(10px);
+  opacity: 0.7;
   pointer-events: none;
   z-index: 0;
+  animation: nubexAmbientAura 4s ease-in-out infinite alternate;
+  transition: opacity 0.35s ease, filter 0.35s ease, transform 0.35s ease;
 }
 
-.brand-logo-img {
+/* SVG del emblema oficial Nubex (Idéntico a la imagen - Más prominente) */
+.nubex-official-logo-svg {
   position: relative;
   z-index: 1;
-  width: 34px;
-  height: 34px;
-  object-fit: contain;
-  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.15));
+  width: 66px;
+  height: 45px;
+  display: block;
+  filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.55));
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.35s ease;
+  overflow: visible;
+}
+
+/* Grupo Nube con Animación de Levitación / Flotación */
+.nubex-animated-cloud-group {
+  transform-origin: 52px 32px;
+  animation: nubexCloudFloat 3.6s ease-in-out infinite alternate;
+}
+
+/* Nube Base en Neón Cyan */
+.nubex-cloud-base {
+  filter: drop-shadow(0 0 6px #0ea5e9);
+  transition: stroke 0.3s ease;
+}
+
+/* Corriente Láser Neón Animada que viaja por el contorno de la Nube */
+.nubex-cloud-laser {
+  stroke-dasharray: 55 170;
+  stroke-dashoffset: 225;
+  animation: nubexCloudLaserStream 3s linear infinite, nubexCloudNeonGlow 2.4s ease-in-out infinite alternate;
+}
+
+/* Pistas de circuitos electrónicos internos */
+.nubex-circuit-track,
+.nubex-circuit-track-lower {
+  stroke-dasharray: 40;
+  stroke-dashoffset: 0;
+  filter: drop-shadow(0 0 5px #38bdf8);
+  animation: nubexCircuitScan 4s ease-in-out infinite;
+}
+
+/* Nodo terminal del circuito */
+.nubex-circuit-node {
+  filter: drop-shadow(0 0 7px #38bdf8);
+  animation: nubexNodeGlow 2.5s ease-in-out infinite;
+}
+
+/* Símbolo de código </> */
+.nubex-code-symbol {
+  filter: drop-shadow(0 0 5px #38bdf8);
+  animation: nubexCodeGlow 3s ease-in-out infinite;
+  transition: filter 0.3s ease;
+}
+
+/* Letra N 3D Electrizante y de Alto Contraste */
+.nubex-3d-letter-n-group {
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 10px rgba(56, 189, 248, 0.65));
   transition: filter 0.3s ease, transform 0.3s ease;
 }
 
-.logo-container:hover .brand-logo-img {
-  filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.28));
-  transform: scale(1.04);
+.n-specular-light {
+  animation: nubexSpecularSweep 3.5s ease-in-out infinite;
+}
+
+/* Interacciones Hover */
+.logo-container:hover .nubex-official-logo-svg {
+  transform: scale(1.08) translateY(-1px);
+  filter: drop-shadow(0 0 18px rgba(56, 189, 248, 0.85)) drop-shadow(0 0 4px #ffffff);
+}
+
+.logo-container:hover .nubex-3d-letter-n-group {
+  filter: drop-shadow(0 0 14px #38bdf8) drop-shadow(0 0 20px #0284c7);
+}
+
+.logo-container:hover .nubex-cloud-laser {
+  animation-duration: 1.5s;
 }
 
 .logo-container:hover .logo-aura {
   opacity: 1;
-  filter: blur(10px);
+  filter: blur(14px);
+  transform: scale(1.2);
 }
 
-.logo-text {
+.logo-container:hover .nubex-circuit-node {
+  animation-duration: 1.2s;
+}
+
+.logo-container:hover .nubex-x-accent {
+  box-shadow: 0 0 12px #38bdf8, 0 0 20px #0ea5e9;
+  transform: scale(1.3);
+}
+
+.logo-container:hover .logo-aura {
+  opacity: 1;
+  filter: blur(14px);
+  transform: scale(1.2);
+}
+
+/* Tipografía Oficial Nubex (Más compacta y elegante) */
+.nubex-brand-identity {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1;
+}
+
+.nubex-title-row {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.nubex-prefix-text {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.35rem;
-  letter-spacing: -0.5px;
-  color: var(--text-light);
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  letter-spacing: 0.2px;
 }
 
-.logo-text span {
-  color: var(--primary-light);
+.nubex-wordmark-bold {
+  position: relative;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.8px;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: baseline;
+  text-shadow: 0 0 12px rgba(56, 189, 248, 0.3);
+}
+
+/* Punto / Acento Cyan sobre la X de NUBEX */
+.nubex-x-accent {
+  position: absolute;
+  top: 1px;
+  right: -3px;
+  width: 4px;
+  height: 4px;
+  background: #38bdf8;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #38bdf8, 0 0 10px #0284c7;
+  animation: nubexDotPulse 2.8s ease-in-out infinite;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Subtexto Software & Cloud */
+.nubex-sub-caption {
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #38bdf8;
+  text-transform: uppercase;
+  margin-top: 2px;
+  opacity: 0.92;
+}
+
+@media (max-width: 480px) {
+  .logo-container {
+    gap: 8px;
+  }
+  .logo-glow-wrapper {
+    width: 48px;
+    height: 34px;
+  }
+  .nubex-official-logo-svg {
+    width: 52px;
+    height: 36px;
+  }
+  .nubex-prefix-text {
+    font-size: 0.76rem;
+  }
+  .nubex-wordmark-bold {
+    font-size: 0.98rem;
+  }
+  .nubex-sub-caption {
+    font-size: 0.46rem;
+    letter-spacing: 1.2px;
+  }
+}
+
+/* Keyframe Animations */
+@keyframes nubexTwinGlow {
+  0% {
+    filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.4));
+  }
+  100% {
+    filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.75)) drop-shadow(0 0 3px rgba(255, 255, 255, 0.35));
+  }
+}
+
+@keyframes nubexCloudFloat {
+  0% {
+    transform: translateY(1.5px);
+  }
+  100% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes nubexCloudLaserStream {
+  0% {
+    stroke-dashoffset: 205;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes nubexCloudNeonGlow {
+  0% {
+    filter: drop-shadow(0 0 4px #38bdf8);
+  }
+  100% {
+    filter: drop-shadow(0 0 12px #38bdf8) drop-shadow(0 0 3px #ffffff);
+  }
+}
+
+@keyframes nubexAmbientAura {
+  0% {
+    opacity: 0.55;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 0.88;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes nubexCloudPulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 5px #38bdf8);
+  }
+  50% {
+    filter: drop-shadow(0 0 11px #38bdf8) drop-shadow(0 0 2px #ffffff);
+  }
+}
+
+@keyframes nubexCircuitScan {
+  0%, 100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+    stroke: #7dd3fc;
+  }
+}
+
+@keyframes nubexNodeGlow {
+  0%, 100% {
+    transform: scale(0.9);
+    filter: drop-shadow(0 0 4px #38bdf8);
+  }
+  50% {
+    transform: scale(1.25);
+    filter: drop-shadow(0 0 10px #38bdf8) drop-shadow(0 0 3px #ffffff);
+  }
+}
+
+@keyframes nubexCodeGlow {
+  0%, 100% {
+    opacity: 0.75;
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 8px #38bdf8);
+  }
+}
+
+@keyframes nubexSpecularSweep {
+  0%, 100% {
+    stroke-opacity: 0.4;
+  }
+  50% {
+    stroke-opacity: 0.95;
+  }
+}
+
+@keyframes nubexDotPulse {
+  0%, 100% {
+    opacity: 0.8;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
 }
 
 /* Menú de Navegación */

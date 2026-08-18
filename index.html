@@ -25,11 +25,75 @@
   <nav class="navbar">
     <div class="container">
       <a href="#inicio" class="logo-container" aria-label="Capacitaciones Nubex Inicio">
+        <!-- 1. EMBLEMA OFICIAL NUBEX (Nube Neón + N 3D + Circuito + </>) - SIN FONDO -->
         <div class="logo-glow-wrapper">
           <div class="logo-aura"></div>
-          <img src="https://res.cloudinary.com/uzu50olu/image/upload/f_auto,q_auto/Logo_Nubex" alt="Nubex Logo" class="brand-logo-img" width="34" height="34" loading="eager" referrerPolicy="no-referrer">
+          <svg class="nubex-official-logo-svg" viewBox="0 0 110 75" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <!-- Gradiente oficial para la N 3D (Azul eléctrico a cyan) -->
+              <linearGradient id="nubex3DNGrad-nav" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="45%" stop-color="#0284c7" />
+                <stop offset="100%" stop-color="#0062cc" />
+              </linearGradient>
+              <!-- Gradiente de haz láser neón para la nube -->
+              <linearGradient id="nubexLaserGrad-nav" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+                <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.95" />
+                <stop offset="100%" stop-color="#0284c7" stop-opacity="0.25" />
+              </linearGradient>
+            </defs>
+
+            <!-- GRUPO NUBE CON ANIMACIÓN FLOTANTE Y LÁSER CONTINUO -->
+            <g class="nubex-animated-cloud-group">
+              <!-- Trazo base neón cyan de la nube -->
+              <path class="nubex-cloud-base" 
+                    d="M 28 52 C 18 52 11 45 11 36 C 11 27 18 20 27 20 C 29 11 39 4 52 4 C 65 4 75 11 78 21 C 87 21 95 28 95 37 C 95 46 87 52 78 52 Z" 
+                    stroke="#0284c7" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+              
+              <!-- Trazo de corriente láser neón que viaja continuamente por la nube -->
+              <path class="nubex-cloud-laser" 
+                    d="M 28 52 C 18 52 11 45 11 36 C 11 27 18 20 27 20 C 29 11 39 4 52 4 C 65 4 75 11 78 21 C 87 21 95 28 95 37 C 95 46 87 52 78 52 Z" 
+                    stroke="url(#nubexLaserGrad-nav)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- Pistas de circuitos electrónicos internos idénticas a la imagen -->
+              <path class="nubex-circuit-track" d="M 52 32 L 65 32 L 72 38 L 81 38" 
+                    stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="81" cy="38" r="3.5" fill="#38bdf8" class="nubex-circuit-node" />
+              <circle cx="81" cy="38" r="1.6" fill="#ffffff" />
+              <path class="nubex-circuit-track-lower" d="M 52 44 L 73 44" 
+                    stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" />
+
+              <!-- Símbolo de código </> inferior derecho -->
+              <g class="nubex-code-symbol" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M 75 60 L 71 63.5 L 75 67" />
+                <line x1="79" y1="68" x2="82.5" y2="59" />
+                <path d="M 86.5 60 L 90.5 63.5 L 86.5 67" />
+              </g>
+            </g>
+
+            <!-- LETRA 'N' 3D EN EL FRENTE (AZUL ELÉCTRICO / CYAN BRILLANTE) -->
+            <g class="nubex-3d-letter-n-group">
+              <!-- Barra vertical izquierda -->
+              <rect x="18" y="10" width="10.5" height="50" rx="5.25" fill="url(#nubex3DNGrad-nav)" />
+              <!-- Barra diagonal -->
+              <path d="M 18.5 11 L 47.5 50 C 49 52.2 46.5 55 43.5 55 C 41.5 55 40 54 39 52.5 L 18.5 21 Z" fill="url(#nubex3DNGrad-nav)" />
+              <!-- Barra vertical derecha -->
+              <rect x="38" y="10" width="10.5" height="50" rx="5.25" fill="url(#nubex3DNGrad-nav)" />
+              <!-- Reflejo especular blanco para profundidad 3D -->
+              <line x1="23.25" y1="16" x2="23.25" y2="54" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.75" class="n-specular-light" />
+            </g>
+          </svg>
         </div>
-        <span class="logo-text">Capacitaciones <span>Nubex</span></span>
+
+        <!-- 2. TIPOGRAFÍA DE MARCA: DESPUÉS DEL LOGO -->
+        <div class="nubex-brand-identity">
+          <div class="nubex-title-row">
+            <span class="nubex-prefix-text">Capacitaciones</span>
+            <span class="nubex-wordmark-bold">NUBEX<span class="nubex-x-accent" aria-hidden="true"></span></span>
+          </div>
+          <span class="nubex-sub-caption">SOFTWARE &amp; CLOUD</span>
+        </div>
       </a>
 
       <!-- Menú de Navegación -->
@@ -1536,11 +1600,66 @@
         <!-- Columna Marca -->
         <div class="footer-brand">
           <div class="logo-container">
+            <!-- EMBLEMA OFICIAL NUBEX -->
             <div class="logo-glow-wrapper">
               <div class="logo-aura"></div>
-              <img src="https://res.cloudinary.com/uzu50olu/image/upload/f_auto,q_auto/Logo_Nubex" alt="Nubex Logo" class="brand-logo-img" width="30" height="30" loading="lazy" referrerPolicy="no-referrer">
+              <svg class="nubex-official-logo-svg" viewBox="0 0 110 75" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width: 60px; height: 41px;">
+                <defs>
+                  <linearGradient id="nubex3DNGrad-ft" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#38bdf8" />
+                    <stop offset="45%" stop-color="#0284c7" />
+                    <stop offset="100%" stop-color="#0062cc" />
+                  </linearGradient>
+                  <linearGradient id="nubexLaserGrad-ft" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+                    <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.95" />
+                    <stop offset="100%" stop-color="#0284c7" stop-opacity="0.25" />
+                  </linearGradient>
+                </defs>
+
+                <!-- GRUPO NUBE ANIMADA -->
+                <g class="nubex-animated-cloud-group">
+                  <path class="nubex-cloud-base" 
+                        d="M 28 52 C 18 52 11 45 11 36 C 11 27 18 20 27 20 C 29 11 39 4 52 4 C 65 4 75 11 78 21 C 87 21 95 28 95 37 C 95 46 87 52 78 52 Z" 
+                        stroke="#0284c7" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+                  <path class="nubex-cloud-laser" 
+                        d="M 28 52 C 18 52 11 45 11 36 C 11 27 18 20 27 20 C 29 11 39 4 52 4 C 65 4 75 11 78 21 C 87 21 95 28 95 37 C 95 46 87 52 78 52 Z" 
+                        stroke="url(#nubexLaserGrad-ft)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+
+                  <!-- Circuitos -->
+                  <path class="nubex-circuit-track" d="M 52 32 L 65 32 L 72 38 L 81 38" 
+                        stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="81" cy="38" r="3.5" fill="#38bdf8" class="nubex-circuit-node" />
+                  <circle cx="81" cy="38" r="1.6" fill="#ffffff" />
+                  <path class="nubex-circuit-track-lower" d="M 52 44 L 73 44" 
+                        stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" />
+
+                  <!-- Código </> -->
+                  <g class="nubex-code-symbol" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M 75 60 L 71 63.5 L 75 67" />
+                    <line x1="79" y1="68" x2="82.5" y2="59" />
+                    <path d="M 86.5 60 L 90.5 63.5 L 86.5 67" />
+                  </g>
+                </g>
+
+                <!-- LETRA 'N' 3D -->
+                <g class="nubex-3d-letter-n-group">
+                  <rect x="18" y="10" width="10.5" height="50" rx="5.25" fill="url(#nubex3DNGrad-ft)" />
+                  <path d="M 18.5 11 L 47.5 50 C 49 52.2 46.5 55 43.5 55 C 41.5 55 40 54 39 52.5 L 18.5 21 Z" fill="url(#nubex3DNGrad-ft)" />
+                  <rect x="38" y="10" width="10.5" height="50" rx="5.25" fill="url(#nubex3DNGrad-ft)" />
+                  <line x1="23.25" y1="16" x2="23.25" y2="54" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.75" class="n-specular-light" />
+                </g>
+              </svg>
             </div>
-            <span class="logo-text" style="font-size: 1.25rem;">Capacitaciones <span>Nubex</span></span>
+
+            <!-- TIPOGRAFÍA DE MARCA -->
+            <div class="nubex-brand-identity">
+              <div class="nubex-title-row">
+                <span class="nubex-prefix-text" style="font-size: 0.85rem;">Capacitaciones</span>
+                <span class="nubex-wordmark-bold" style="font-size: 1.15rem;">NUBEX<span class="nubex-x-accent" aria-hidden="true"></span></span>
+              </div>
+              <span class="nubex-sub-caption">SOFTWARE &amp; CLOUD</span>
+            </div>
           </div>
           <p class="footer-desc">
             Aprende creando. Construye el futuro. La plataforma de capacitaciones líder para formar a las mentes del mañana a través del desarrollo ágil real.
