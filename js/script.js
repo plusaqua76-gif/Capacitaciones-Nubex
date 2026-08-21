@@ -2299,4 +2299,13 @@ function initWhatsAppFloatTracker() {
   });
 }
 
+// Inicialización de la aplicación cuando el DOM esté listo
+if (typeof document !== 'undefined') {
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startApp);
+  } else {
+    startApp();
+  }
+}
+
 

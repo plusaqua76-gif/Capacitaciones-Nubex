@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 0 95 75" fill="none">
+  <defs>
+    <!-- Gradiente oficial para la N 3D (Azul eléctrico a cyan) -->
+    <linearGradient id="nubexFaviconNGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="45%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0062cc" />
+    </linearGradient>
+    <!-- Gradiente de haz láser neón para la nube -->
+    <linearGradient id="nubexFaviconLaserGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <!-- GRUPO NUBE CON TRAZO NEÓN -->
+  <g>
+    <!-- Trazo base neón cyan de la nube -->
+    <path d="M 28 52 C 18 52 11 45 11 36 C 11 27 18 20 27 20 C 29 11 39 4 52 4 C 65 4 75 11 78 21 C 87 21 95 28 95 37 C 95 46 87 52 78 52 Z" 
+          stroke="#0284c7" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Trazo de corriente láser neón -->
+    <path d="M 28 52 C 18 52 11 45 11 36 C 11 27 18 20 27 20 C 29 11 39 4 52 4 C 65 4 75 11 78 21 C 87 21 95 28 95 37 C 95 46 87 52 78 52 Z" 
+          stroke="url(#nubexFaviconLaserGrad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Pistas de circuitos electrónicos internos -->
+    <path d="M 52 32 L 65 32 L 72 38 L 81 38" 
+          stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="81" cy="38" r="3.5" fill="#38bdf8" />
+    <circle cx="81" cy="38" r="1.6" fill="#ffffff" />
+    <path d="M 52 44 L 73 44" 
+          stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- Símbolo de código </> inferior derecho -->
+    <g stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 75 60 L 71 63.5 L 75 67" />
+      <line x1="79" y1="68" x2="82.5" y2="59" />
+      <path d="M 86.5 60 L 90.5 63.5 L 86.5 67" />
+    </g>
+  </g>
+
+  <!-- LETRA 'N' 3D EN EL FRENTE (AZUL ELÉCTRICO / CYAN BRILLANTE) -->
+  <g>
+    <!-- Barra vertical izquierda -->
+    <rect x="18" y="10" width="10.5" height="50" rx="5.25" fill="url(#nubexFaviconNGrad)" />
+    <!-- Barra diagonal -->
+    <path d="M 18.5 11 L 47.5 50 C 49 52.2 46.5 55 43.5 55 C 41.5 55 40 54 39 52.5 L 18.5 21 Z" fill="url(#nubexFaviconNGrad)" />
+    <!-- Barra vertical derecha -->
+    <rect x="38" y="10" width="10.5" height="50" rx="5.25" fill="url(#nubexFaviconNGrad)" />
+    <!-- Reflejo especular blanco para profundidad 3D -->
+    <line x1="23.25" y1="16" x2="23.25" y2="54" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+  </g>
+</svg>
